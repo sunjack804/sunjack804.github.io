@@ -1,0 +1,146 @@
+[
+  {
+    "title": "数据结构",
+    "name": "data-structure",
+    "children": [
+      {
+        "title": "线性表",
+        "name": "linear-list",
+        "path": "/docs/data-structure/linear-list"
+      },
+      {
+        "title": "栈与队列",
+        "name": "stack-queue",
+        "path": "/docs/data-structure/stack-queue"
+      },
+      {
+        "title": "树与二叉树",
+        "name": "tree",
+        "path": "/docs/data-structure/tree"
+      },
+      {
+        "title": "图",
+        "name": "graph",
+        "path": "/docs/data-structure/graph"
+      },
+      {
+        "title": "查找",
+        "name": "search",
+        "path": "/docs/data-structure/search"
+      },
+      {
+        "title": "排序",
+        "name": "sort",
+        "path": "/docs/data-structure/sort"
+      }
+    ]
+  },
+  {
+    "title": "计算机组成原理",
+    "name": "computer-organization",
+    "children": [
+      {
+        "title": "计算机系统概述",
+        "name": "overview",
+        "path": "/docs/computer-organization/overview"
+      },
+      {
+        "title": "数据的表示和运算",
+        "name": "data-representation",
+        "path": "/docs/computer-organization/data-representation"
+      },
+      {
+        "title": "存储系统",
+        "name": "memory",
+        "path": "/docs/computer-organization/memory"
+      },
+      {
+        "title": "指令系统",
+        "name": "instruction",
+        "path": "/docs/computer-organization/instruction"
+      },
+      {
+        "title": "中央处理器",
+        "name": "cpu",
+        "path": "/docs/computer-organization/cpu"
+      },
+      {
+        "title": "总线",
+        "name": "bus",
+        "path": "/docs/computer-organization/bus"
+      },
+      {
+        "title": "输入输出系统",
+        "name": "io",
+        "path": "/docs/computer-organization/io"
+      }
+    ]
+  },
+  {
+    "title": "操作系统",
+    "name": "operating-system",
+    "children": [
+      {
+        "title": "操作系统概述",
+        "name": "overview",
+        "path": "/docs/operating-system/overview"
+      },
+      {
+        "title": "进程管理",
+        "name": "process",
+        "path": "/docs/operating-system/process"
+      },
+      {
+        "title": "内存管理",
+        "name": "memory",
+        "path": "/docs/operating-system/memory"
+      },
+      {
+        "title": "文件管理",
+        "name": "file",
+        "path": "/docs/operating-system/file"
+      },
+      {
+        "title": "设备管理",
+        "name": "device",
+        "path": "/docs/operating-system/device"
+      }
+    ]
+  },
+  {
+    "title": "计算机网络",
+    "name": "computer-network",
+    "children": [
+      {
+        "title": "计算机网络概述",
+        "name": "overview",
+        "path": "/docs/computer-network/overview"
+      },
+      {
+        "title": "物理层",
+        "name": "physical",
+        "path": "/docs/computer-network/physical"
+      },
+      {
+        "title": "数据链路层",
+        "name": "data-link",
+        "path": "/docs/computer-network/data-link"
+      },
+      {
+        "title": "网络层",
+        "name": "network",
+        "path": "/docs/computer-network/network"
+      },
+      {
+        "title": "传输层",
+        "name": "transport",
+        "path": "/docs/computer-network/transport"
+      },
+      {
+        "title": "应用层",
+        "name": "application",
+        "path": "/docs/computer-network/application"
+      }
+    ]
+  }
+]
